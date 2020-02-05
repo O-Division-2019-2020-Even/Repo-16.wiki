@@ -1,1 +1,6 @@
-Welcome to the Repo-16 wiki!
+## Team 16
+### Team members
+* Manoj karajol
+* Sanjay 
+* Ribhav Ostwal
+* Shivanand 
